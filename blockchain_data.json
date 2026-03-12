@@ -1,0 +1,219 @@
+[
+    {
+        "index": 1,
+        "timestamp": "2026-01-27 19:22:38.327729",
+        "data": "Genesis Block",
+        "previous_hash": "0",
+        "hash": "e457f34bc77dc031ae82f28e0a4be02316859c7c5ea0a8b32542ba53f8ff61cb"
+    },
+    {
+        "index": 2,
+        "timestamp": "2026-01-27 19:23:12.480351",
+        "data": "You won free money. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "e457f34bc77dc031ae82f28e0a4be02316859c7c5ea0a8b32542ba53f8ff61cb",
+        "hash": "185439e61c2804e4b7ef5123620af9888094cb12897e247ee8add2aa9321202f"
+    },
+    {
+        "index": 3,
+        "timestamp": "2026-01-27 21:29:50.634673",
+        "data": "Congratulations! You have won free Lottery. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "185439e61c2804e4b7ef5123620af9888094cb12897e247ee8add2aa9321202f",
+        "hash": "2acff8e2450d31447e19695d0eba839f9c9cc2e94dbf5c8dfb556fb61924e463"
+    },
+    {
+        "index": 4,
+        "timestamp": "2026-01-27 21:53:59.716873",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "2acff8e2450d31447e19695d0eba839f9c9cc2e94dbf5c8dfb556fb61924e463",
+        "hash": "293babbcce0446adc82a1699e36ce5d30b29083833ae85390ac8e749d4e2ffc8"
+    },
+    {
+        "index": 5,
+        "timestamp": "2026-01-27 22:59:14.159801",
+        "data": "Congratulations! You have won free Lottery12. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "293babbcce0446adc82a1699e36ce5d30b29083833ae85390ac8e749d4e2ffc8",
+        "hash": "3e70ef2a9d7872b925abdbfed34dbf9adcbb97acce52d2856437dfec1503e6b5"
+    },
+    {
+        "index": 6,
+        "timestamp": "2026-01-27 22:59:24.117591",
+        "data": "Congratulations! You have won free Lottery123. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "3e70ef2a9d7872b925abdbfed34dbf9adcbb97acce52d2856437dfec1503e6b5",
+        "hash": "fa3038d75e7d78a8f4a827e3005248524508518c8021dd2bcfe185a352a0aca4"
+    },
+    {
+        "index": 7,
+        "timestamp": "2026-01-27 23:00:12.432880",
+        "data": "Congratulations! You have won free Lottery211. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "fa3038d75e7d78a8f4a827e3005248524508518c8021dd2bcfe185a352a0aca4",
+        "hash": "b72482cefe86b72d863d57891eac2cfa638359bd2101822af3df551151a9505a"
+    },
+    {
+        "index": 8,
+        "timestamp": "2026-01-27 23:05:02.019725",
+        "data": "Congratulations! You have won free Lottery211. Send OTP urgently | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "b72482cefe86b72d863d57891eac2cfa638359bd2101822af3df551151a9505a",
+        "hash": "16664b6df037ac441a59d08a93fe6c6edcb47185c48ee2855724e711b6684a3d"
+    },
+    {
+        "index": 9,
+        "timestamp": "2026-01-27 23:05:28.487312",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently plllzzz | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "16664b6df037ac441a59d08a93fe6c6edcb47185c48ee2855724e711b6684a3d",
+        "hash": "dbc95595609e10a3a08414ca56123373b7f311f7cc94c2ceeba30ea7ccdfe6fc"
+    },
+    {
+        "index": 10,
+        "timestamp": "2026-01-27 23:25:35.633633",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently please | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "dbc95595609e10a3a08414ca56123373b7f311f7cc94c2ceeba30ea7ccdfe6fc",
+        "hash": "d723fc8a7ba31d850157ea147df65a173f9df4a57f3d7b0a318bd5535dc77c94"
+    },
+    {
+        "index": 11,
+        "timestamp": "2026-01-27 23:35:07.537424",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently please123 | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "d723fc8a7ba31d850157ea147df65a173f9df4a57f3d7b0a318bd5535dc77c94",
+        "hash": "3d1b05c2f081e25ab268091ffb72756e2c96e2e11b9a1eded8119bf0946633cd"
+    },
+    {
+        "index": 12,
+        "timestamp": "2026-01-28 00:25:58.392907",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently please123321 | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "3d1b05c2f081e25ab268091ffb72756e2c96e2e11b9a1eded8119bf0946633cd",
+        "hash": "172a0ce058a4b3303c55a55e5c5cbc592d198c9fed99b80d4d8105d5944db103"
+    },
+    {
+        "index": 13,
+        "timestamp": "2026-01-28 00:37:02.579347",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently please12332 | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "172a0ce058a4b3303c55a55e5c5cbc592d198c9fed99b80d4d8105d5944db103",
+        "hash": "e5416af56e3a3db4b5e1e399b0fbb7d920b927e42aa4e9b72fdd3b48340a33c2"
+    },
+    {
+        "index": 14,
+        "timestamp": "2026-01-28 00:42:51.897890",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently pl | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "e5416af56e3a3db4b5e1e399b0fbb7d920b927e42aa4e9b72fdd3b48340a33c2",
+        "hash": "38b98a67a267c2cc48ace2d09b234142ab8a355da677f3c1ad16c0dc7d5f8bb6"
+    },
+    {
+        "index": 15,
+        "timestamp": "2026-01-28 12:00:25.392495",
+        "data": "Congratulations! You have won free Lottery1. Send OTP urgently p | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "38b98a67a267c2cc48ace2d09b234142ab8a355da677f3c1ad16c0dc7d5f8bb6",
+        "hash": "92df97da2810c30b1e9ca8aee7e7106a631f8b79cd8a4d7cbe9b702ae1ce9a81"
+    },
+    {
+        "index": 16,
+        "timestamp": "2026-01-28 12:24:04.226834",
+        "data": "Congratulations! You have won free Lottery1. Send OTP | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "92df97da2810c30b1e9ca8aee7e7106a631f8b79cd8a4d7cbe9b702ae1ce9a81",
+        "hash": "d7d7761ac8542fa3687ffff1cd450e2b409697038da196cc01ee12a1f58985c1"
+    },
+    {
+        "index": 17,
+        "timestamp": "2026-01-28 13:12:21.275309",
+        "data": "Congratulations! You have won free Lottery1. Send OT | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "d7d7761ac8542fa3687ffff1cd450e2b409697038da196cc01ee12a1f58985c1",
+        "hash": "0e83e259355fb9d123f1f652336a1e4fe69ca14eeed9875cfede11212bcd86b0"
+    },
+    {
+        "index": 18,
+        "timestamp": "2026-01-28 13:36:02.550720",
+        "data": "You have won free Lottery1. Send OTP | Score:80 | High Risk \ud83d\udea8 (ML Detected)",
+        "previous_hash": "0e83e259355fb9d123f1f652336a1e4fe69ca14eeed9875cfede11212bcd86b0",
+        "hash": "7bb5a0f16e270c08f837ef0596d0772e9079b0edff98ea61e0bcb2aaaa21df38"
+    },
+    {
+        "index": 19,
+        "timestamp": "2026-01-28 14:00:24.849400",
+        "data": "You have won free Lottery1. Send OTP num | Score:80 | High Risk \ud83d\udea8",
+        "previous_hash": "7bb5a0f16e270c08f837ef0596d0772e9079b0edff98ea61e0bcb2aaaa21df38",
+        "hash": "699b626c96ec0d4ff20a604f83cf8ed659f8388bb09a7294683fc31e76ed1198"
+    },
+    {
+        "index": 20,
+        "timestamp": "2026-01-28 14:16:04",
+        "data": "You have won free Lottery1. Send OTP num | Score:80 | High Risk \ud83d\udea8",
+        "previous_hash": "699b626c96ec0d4ff20a604f83cf8ed659f8388bb09a7294683fc31e76ed1198",
+        "hash": "a8dc76b18afa7b3634848ed3854fab6eeb3deedffe4028662f5090965c2a3455"
+    },
+    {
+        "index": 21,
+        "timestamp": "2026-01-28 14:16:18",
+        "data": "Congratulations! You have won free Lottery1. Send OTp1 | Score:80 | High Risk \ud83d\udea8",
+        "previous_hash": "a8dc76b18afa7b3634848ed3854fab6eeb3deedffe4028662f5090965c2a3455",
+        "hash": "b7195ee13c41c7cfb607e489884123265567aa5999e40e43c745c045e07d689e"
+    },
+    {
+        "index": 22,
+        "timestamp": "2026-01-28 14:35:03",
+        "data": "Congratulations! You have won free Lottery1. Send OTp1",
+        "previous_hash": "b7195ee13c41c7cfb607e489884123265567aa5999e40e43c745c045e07d689e",
+        "hash": "f0bf55a8906b06a7a55db5f6ba02580de6ec52a883064c60a8087474bd3f8b16"
+    },
+    {
+        "index": 23,
+        "timestamp": "2026-01-28 14:35:11",
+        "data": "Congratulations! You have won 50 lakh. Click this link now.",
+        "previous_hash": "f0bf55a8906b06a7a55db5f6ba02580de6ec52a883064c60a8087474bd3f8b16",
+        "hash": "b24fadd20b537ce1965f2e12f81358fb8213266aae9a2a8000ee03d716c685fa"
+    },
+    {
+        "index": 24,
+        "timestamp": "2026-01-28 14:47:16",
+        "data": "Congratulations! You have won 10 lakh. Click this link now",
+        "previous_hash": "b24fadd20b537ce1965f2e12f81358fb8213266aae9a2a8000ee03d716c685fa",
+        "hash": "463d71e95256df368fa671419e2ca4ce6131ff2e7642902be02d2f24fa78f417"
+    },
+    {
+        "index": 25,
+        "timestamp": "2026-01-28 18:30:40",
+        "data": "Congratulations! You have won 10 lakh. Click this link now and kyc | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "463d71e95256df368fa671419e2ca4ce6131ff2e7642902be02d2f24fa78f417",
+        "hash": "e53b3f826eeb2c255b6b50e86be9e172ffb2442be52a6c7d438f78e5bf1e11a9"
+    },
+    {
+        "index": 26,
+        "timestamp": "2026-01-28 21:04:34",
+        "data": "Congratulations! You have won 10 lakh. Click this link now and kyc plz | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "e53b3f826eeb2c255b6b50e86be9e172ffb2442be52a6c7d438f78e5bf1e11a9",
+        "hash": "ba689829fbe6266ee4ace0103399c4077dc2d823e4b0c893b7ad9031d0233a65"
+    },
+    {
+        "index": 27,
+        "timestamp": "2026-01-29 22:07:24",
+        "data": "Congratulations! You have won 10 lakh. Click this bilow | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "ba689829fbe6266ee4ace0103399c4077dc2d823e4b0c893b7ad9031d0233a65",
+        "hash": "71249a8166744a79740ab25be139f2d5378b08ceccd7ed275273ed8c243c237e"
+    },
+    {
+        "index": 28,
+        "timestamp": "2026-01-29 22:39:50",
+        "data": "Congratulations! You have won free Lottery1. Send this | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "71249a8166744a79740ab25be139f2d5378b08ceccd7ed275273ed8c243c237e",
+        "hash": "d648155c15bd6518ec9b3bd916e5507da9d16f9df4c913cd02cc69a9beb1d5af"
+    },
+    {
+        "index": 29,
+        "timestamp": "2026-01-30 20:45:10",
+        "data": "Congratulations brother! You have won 10 lakh. Click this link now and kyc plz | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "d648155c15bd6518ec9b3bd916e5507da9d16f9df4c913cd02cc69a9beb1d5af",
+        "hash": "0d2d953fa6949e86cfa97f57f792c3dacaf73219e599527a573ab2ad256fb7e6"
+    },
+    {
+        "index": 30,
+        "timestamp": "2026-03-12 08:58:03",
+        "data": "send otp verify bank account | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "0d2d953fa6949e86cfa97f57f792c3dacaf73219e599527a573ab2ad256fb7e6",
+        "hash": "d8d02c7b8bf79d24ff22373c2e1198a93ff7391ef472578a6faeff0fbcd4d8ea"
+    },
+    {
+        "index": 31,
+        "timestamp": "2026-03-12 08:58:40",
+        "data": "you won a lotrrey send otp | Score:80 | High Risk (ML Detected)",
+        "previous_hash": "d8d02c7b8bf79d24ff22373c2e1198a93ff7391ef472578a6faeff0fbcd4d8ea",
+        "hash": "eeda352124671099db4698bc5118121b9e29ec71264559252e89f0bbc3c9ade4"
+    }
+]
